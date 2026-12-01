@@ -1,3 +1,11 @@
+
+都是复制过来的，不是本人的，我啥都不会
+都是复制过来的，不是本人的，我啥都不会
+They are all copied, not mine. I don't know anything
+They are all copied, not mine. I don't know anything
+
+
+
 # xray-deploy
 
 把第三方 parso 一键安装套件（xray / cns / amy4 / tinyproxy）复刻成"文件全部来自本仓库"的安装器，外加一个查看 + 修改一体的运维面板。
